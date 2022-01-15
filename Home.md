@@ -29,7 +29,7 @@ Disco(i) per TrueNas con HBA in IT mode (3x4 tera - raidz)
 * GPU distribuita: https://drive.google.com/drive/folders/1GC7RsSr55IYEQ0Li2LlIw7SAXsVepJ2Q?usp=sharing
 
 ### Storage diagram
-![Storage Diagram](https://drive.google.com/file/d/18BuMTy71tq8tnTVy4qd1z7BLjJTs6RbC/view?usp=sharing)
+![Storage Diagram](https://github.com/urbaman/ProxmoxHomeLabNotes/blob/main/Images/Proxmox%20Storage%20diagram.png)
 
 ### Network Diagram
-![Network Diagram](https://drive.google.com/file/d/18MT_zkRiLcj2E2d-7OD5TLLcxJeK6LwI/view?usp=sharing)
+![Network Diagram](https://github.com/urbaman/ProxmoxHomeLabNotes/blob/main/Images/Proxmox%20Storage%20diagram.png)
