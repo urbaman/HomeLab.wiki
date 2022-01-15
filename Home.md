@@ -11,11 +11,11 @@ Il progetto Proxmox prevede di impostare un cluster di almeno tre nodi Proxmox, 
 * TrueNAS (filesystem)
 * HEIMDALL (AppDashboard)
 * debian(s) con Docker Swarm (https://thehomelab.wiki/books/dns-reverse-proxy)
-* * Nginx proxy manager
-* * Cloudflare DNS docker
-* * MariaDB docker
-* * Authelia
-* * PiHole
+ * Nginx proxy manager
+ * Cloudflare DNS docker
+ * MariaDB docker
+ * Authelia
+ * PiHole
 
 ### Server specs:
 
