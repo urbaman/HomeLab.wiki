@@ -26,4 +26,4 @@ Disco(i) per TrueNas con HBA in IT mode (3x4 tera - raidz)
 ### Appunti per how-to da seguire:
 
 * Generale: https://www.kreaweb.be/diy-home-server-introduction/
-* GPU distribuita:
+* GPU distribuita: https://drive.google.com/drive/folders/1GC7RsSr55IYEQ0Li2LlIw7SAXsVepJ2Q?usp=sharing
