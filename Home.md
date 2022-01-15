@@ -32,4 +32,4 @@ Disco(i) per TrueNas con HBA in IT mode (3x4 tera - raidz)
 ![Storage Diagram](https://github.com/urbaman/ProxmoxHomeLabNotes/blob/main/Images/Proxmox%20Storage%20diagram.png)
 
 ### Network Diagram
-![Network Diagram](https://github.com/urbaman/ProxmoxHomeLabNotes/blob/main/Images/Proxmox%20Storage%20diagram.png)
+![Network Diagram](https://github.com/urbaman/ProxmoxHomeLabNotes/blob/main/Images/Proxmox%20Network%20diagram.png)
